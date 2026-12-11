@@ -1,0 +1,19 @@
+# Credenciales privadas
+token.txt
+credenciales.txt
+.env
+.env.local
+
+# Java
+target/
+*.class
+
+# Node
+node_modules/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Sistema operativo
+.DS_Store

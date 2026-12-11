@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.21.2"},"description":"Arranque del servicio auxiliar: una sola responsabilidad, sin base de datos.","main":"app.js","name":"servicio-auxiliar-express","scripts":{"start":"node app.js"},"version":"1.0.0"}
